@@ -1,17 +1,16 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import {
   ArrowRight,
   Award,
   Check,
   ChevronRight,
   Circle,
-  Clock3,
+  Clock,
   ExternalLink,
   Flame,
   Github,
-  Trophy,
-  UserRound,
+  User,
 } from "lucide-react";
 
 import BottomNav from "../components/BottomNav.jsx";
@@ -67,6 +66,7 @@ export default function Dashboard() {
   const [standing, setStanding] = useState(null);
   const [leaderboard, setLeaderboard] = useState([]);
   const [loading, setLoading] = useState(true);
+   const navigate = useNavigate();
 
   useEffect(() => {
     let mounted = true;
@@ -83,6 +83,11 @@ export default function Dashboard() {
         setStudent(me.student);
         setStanding(me.standing);
         setLeaderboard(board.leaderboard || []);
+        if (!me.student) {
+          // No student — require login to view the dashboard.
+          navigate("/login");
+          return;
+        }
       } finally {
         if (mounted) {
           setLoading(false);
@@ -110,7 +115,7 @@ export default function Dashboard() {
 
   if (loading || !student) {
     return (
-      <div className="min-h-screen bg-ink text-ink2">
+      <div className="min-h-screen bg-ember/8 text-ink2">
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
           <header className="flex h-16 items-center justify-between">
             <Logo />
@@ -176,7 +181,7 @@ export default function Dashboard() {
   ======================================================= */
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-ink text-ink2">
+    <div className="min-h-screen overflow-x-hidden bg-ember/8 text-ink2">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* -------------------------------------------------
             Header
@@ -190,7 +195,7 @@ export default function Dashboard() {
             aria-label="Open profile"
             className="group flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-surface-line bg-surface transition-colors hover:border-signal"
           >
-            <UserRound className="h-4 w-4 text-muted transition-colors group-hover:text-ink2" />
+            <User className="h-4 w-4 text-muted transition-colors group-hover:text-ink2" />
           </a>
         </header>
 
@@ -275,7 +280,7 @@ export default function Dashboard() {
 
                 <div className="mt-5 flex flex-wrap gap-2">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-ink px-3 py-1.5 text-xs text-muted">
-                    <Clock3 className="h-3.5 w-3.5" />
+                    <Clock className="h-3.5 w-3.5" />
                     {currentTask?.estMinutes || 60} min
                   </span>
 
@@ -509,7 +514,7 @@ export default function Dashboard() {
 
                 <div className="flex items-center justify-between px-4 py-3">
                   <span className="inline-flex items-center gap-1.5 text-[11px] text-muted">
-                    <Trophy className="h-3.5 w-3.5" />
+                    <Award className="h-3.5 w-3.5" />
                     Your position
                   </span>
 
@@ -664,7 +669,7 @@ export default function Dashboard() {
             >
               <div className="flex items-start gap-3">
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-ink">
-                  <UserRound className="h-4 w-4 text-muted" />
+                  <User className="h-4 w-4 text-muted" />
                 </div>
 
                 <div className="min-w-0 flex-1">

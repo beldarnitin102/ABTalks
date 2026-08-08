@@ -30,7 +30,13 @@ const HomeHeroText = () => {
             {/* Single Action Button with Navigation hook */}
             <div className='mt-8 w-full sm:w-auto px-4 sm:px-0'>
                 <button 
+                    type="button"
                     onClick={() => navigate('/dashboard')}
+                    onKeyDown={(event) => {
+                        if (event.key === 'Enter') {
+                            navigate('/dashboard');
+                        }
+                    }}
                     className='w-full sm:px-10 bg-[#D3FD50] text-black font-bold uppercase tracking-wider py-4 text-sm rounded-none hover:bg-white transition-all transform active:scale-95 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)]'
                 >
                     Start 60 Days Challenge

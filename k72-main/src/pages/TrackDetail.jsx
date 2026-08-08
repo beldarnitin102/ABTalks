@@ -4,19 +4,19 @@ import {
   ArrowLeft,
   ArrowRight,
   Check,
-  Clock3,
+  Clock,
   Code2,
   Layers3,
   Play,
   Server,
-  Sparkles,
+  Star,
   Terminal,
 } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import Logo from "../components/Logo.jsx";
-import { getTrackBySlug } from "../data/tracks.js";
+import { getTrackBySlug } from "../data/track.js";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -251,7 +251,7 @@ export default function TrackDetail() {
                   </span>
 
                   <span className="inline-flex items-center gap-2">
-                    <Sparkles className="h-3.5 w-3.5" />
+                    <Star className="h-3.5 w-3.5" />
                     {track.level}
                   </span>
 
@@ -634,7 +634,7 @@ export default function TrackDetail() {
             <div className="relative">
 
               <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-ember/10">
-                <Sparkles className="h-5 w-5 text-ember" />
+                <Star className="h-5 w-5 text-ember" />
               </div>
 
 

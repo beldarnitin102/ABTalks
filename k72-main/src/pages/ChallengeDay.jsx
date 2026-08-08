@@ -4,17 +4,17 @@ import {
   ArrowLeft,
   ArrowRight,
   Check,
-  CheckCircle2,
-  Clock3,
+  CheckCircle,
+  Clock,
   ExternalLink,
   Github,
   Info,
   Linkedin,
   Loader2,
-  LockKeyhole,
+  Lock,
   Send,
-  Sparkles,
-  TriangleAlert,
+  Star,
+  AlertTriangle,
 } from "lucide-react";
 
 import BottomNav from "../components/BottomNav.jsx";
@@ -286,7 +286,7 @@ export default function ChallengeDay() {
 
           <main className="flex flex-1 flex-col items-center justify-center pb-24 text-center">
             <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-danger/10">
-              <TriangleAlert className="h-6 w-6 text-danger" />
+              <AlertTriangle className="h-6 w-6 text-danger" />
             </div>
 
             <h1 className="mt-5 font-display text-2xl font-bold text-ink2">
@@ -365,22 +365,22 @@ export default function ChallengeDay() {
             <div className="flex flex-wrap items-center gap-2">
               {isSubmitted ? (
                 <StatusBadge type="submitted">
-                  <CheckCircle2 className="h-3 w-3" />
+                  <CheckCircle className="h-3 w-3" />
                   Submitted
                 </StatusBadge>
               ) : isMissed ? (
                 <StatusBadge type="missed">
-                  <TriangleAlert className="h-3 w-3" />
+                  <AlertTriangle className="h-3 w-3" />
                   Missed
                 </StatusBadge>
               ) : isToday ? (
                 <StatusBadge type="today">
-                  <Sparkles className="h-3 w-3" />
+                  <Star className="h-3 w-3" />
                   Today
                 </StatusBadge>
               ) : isFuture ? (
                 <StatusBadge>
-                  <LockKeyhole className="h-3 w-3" />
+                  <Lock className="h-3 w-3" />
                   Upcoming
                 </StatusBadge>
               ) : (
@@ -402,7 +402,7 @@ export default function ChallengeDay() {
 
             <div className="mt-5 flex flex-wrap gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-surface-line bg-surface px-3 py-1.5 text-[11px] text-muted">
-                <Clock3 className="h-3.5 w-3.5" />
+                <Clock className="h-3.5 w-3.5" />
                 {task.estMinutes || 60} min
               </span>
 
@@ -429,7 +429,7 @@ export default function ChallengeDay() {
               <article className="rounded-3xl border border-surface-line bg-surface p-5 sm:p-7">
                 <div className="flex items-start gap-3">
                   <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-ember/10">
-                    <Sparkles className="h-4 w-4 text-ember" />
+                    <Star className="h-4 w-4 text-ember" />
                   </div>
 
                   <div>
@@ -519,7 +519,7 @@ export default function ChallengeDay() {
                 <article className="rounded-2xl border border-commit/20 bg-commit/5 p-5 sm:p-6">
                   <div className="flex items-start gap-3">
                     <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-commit/10">
-                      <CheckCircle2 className="h-4 w-4 text-commit" />
+                      <CheckCircle className="h-4 w-4 text-commit" />
                     </div>
 
                     <div className="min-w-0">
@@ -685,7 +685,7 @@ export default function ChallengeDay() {
 
                     {error && (
                       <div className="mt-5 flex items-start gap-2 rounded-xl border border-danger/20 bg-danger/5 p-3">
-                        <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0 text-danger" />
+                        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-danger" />
 
                         <p className="text-xs leading-5 text-danger">{error}</p>
                       </div>
@@ -695,7 +695,7 @@ export default function ChallengeDay() {
 
                     {success && (
                       <div className="mt-5 flex items-start gap-2 rounded-xl border border-commit/20 bg-commit/5 p-3">
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-commit" />
+                        <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-commit" />
 
                         <p className="text-xs leading-5 text-commit">
                           {success}
@@ -722,7 +722,7 @@ export default function ChallengeDay() {
                         </>
                       ) : isFuture ? (
                         <>
-                          <LockKeyhole className="h-4 w-4" />
+                          <Lock className="h-4 w-4" />
                           Available on Day {dayNumber}
                         </>
                       ) : (
@@ -736,7 +736,7 @@ export default function ChallengeDay() {
                     {/* Trust note */}
 
                     <div className="mt-4 flex items-start gap-2 text-[10px] leading-4 text-muted">
-                      <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                      <CheckCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
 
                       <p>
                         Your proof becomes part of your public learning streak.

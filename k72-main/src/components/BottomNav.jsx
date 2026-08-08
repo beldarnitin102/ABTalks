@@ -1,10 +1,10 @@
 import { NavLink } from "react-router-dom";
-import { LayoutGrid, CalendarDays, Trophy, User } from "lucide-react";
+import { LayoutGrid, Calendar, Award, User } from "lucide-react";
 
 const items = [
   { to: "/dashboard", label: "Home", icon: LayoutGrid },
-  { to: "/day/12", label: "Today", icon: CalendarDays },
-  { to: "/dashboard#standing", label: "Standing", icon: Trophy },
+  { to: "/day/12", label: "Today", icon: Calendar },
+  { to: "/dashboard#standing", label: "Standing", icon: Award },
   { to: "/dashboard#profile", label: "Profile", icon: User },
 ];
 

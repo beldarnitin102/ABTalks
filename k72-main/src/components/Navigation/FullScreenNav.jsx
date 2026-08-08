@@ -21,34 +21,20 @@ const FullScreenNav = () => {
         amount: -0.3,
       },
     });
-    tl.to(".link", {
-      opacity: 1,
-      rotateX: 0,
-      stagger: {
-        amount: 0.3,
-      },
-    });
-    tl.to(".navlink", {
+    tl.to("#fullscreennav .navlink", {
       opacity: 1,
     });
   }
   function gsapAnimationReverse() {
     const tl = gsap.timeline();
-    tl.to(".link", {
+    tl.to("#fullscreennav .navlink", {
       opacity: 0,
-      rotateX: 90,
-      stagger: {
-        amount: 0.1,
-      },
     });
     tl.to(".stairing", {
       height: 0,
       stagger: {
         amount: 0.1,
       },
-    });
-    tl.to(".navlink", {
-      opacity: 0,
     });
     tl.to(".fullscreennav", {
       display: "none",

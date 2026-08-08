@@ -1,0 +1,1262 @@
+[
+  {
+    "day": 1,
+    "title": "Set up your project skeleton",
+    "brief": "Initialize a Git repo, scaffold a React + Node app, and push your first commit.",
+    "checklist": [
+      "Create repo",
+      "Add README with your 60-day goal",
+      "Push initial commit"
+    ],
+    "estMinutes": 52,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "title": "Build a responsive navbar",
+    "brief": "Create a navbar that collapses into a mobile menu below 640px.",
+    "checklist": [
+      "Use flexbox/grid",
+      "Add a hamburger toggle",
+      "Test at 390px width"
+    ],
+    "estMinutes": 59,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "title": "Wire up React Router",
+    "brief": "Add client-side routing with at least 3 pages.",
+    "checklist": [
+      "Install react-router-dom",
+      "Create Home/About/Contact routes",
+      "Add active link styles"
+    ],
+    "estMinutes": 66,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "title": "Build a REST API with Express",
+    "brief": "Stand up a basic Express server with 2 endpoints.",
+    "checklist": [
+      "GET /health",
+      "GET /items",
+      "Return JSON, not strings"
+    ],
+    "estMinutes": 73,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "title": "Connect MongoDB",
+    "brief": "Persist data from your API into a MongoDB collection.",
+    "checklist": [
+      "Create a Mongoose schema",
+      "Write a POST endpoint that saves a doc",
+      "Verify in MongoDB Compass or Atlas"
+    ],
+    "estMinutes": 80,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "title": "Add form validation",
+    "brief": "Validate a signup form on both client and server.",
+    "checklist": [
+      "Required-field checks",
+      "Email format check",
+      "Show inline error states"
+    ],
+    "estMinutes": 87,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "title": "Implement authentication basics",
+    "brief": "Add a login flow using JWT or sessions.",
+    "checklist": [
+      "Hash passwords with bcrypt",
+      "Issue a signed JWT",
+      "Protect one route with middleware"
+    ],
+    "estMinutes": 94,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "title": "Design a component library",
+    "brief": "Build 5 reusable UI components: button, card, input, badge, modal.",
+    "checklist": [
+      "One file per component",
+      "Support variants via props",
+      "Add a demo page"
+    ],
+    "estMinutes": 101,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "title": "Animate a page transition",
+    "brief": "Add a subtle enter/exit animation between two views.",
+    "checklist": [
+      "Use CSS transitions or Framer Motion",
+      "Keep it under 300ms",
+      "Respect prefers-reduced-motion"
+    ],
+    "estMinutes": 48,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "title": "Build a dark mode toggle",
+    "brief": "Let users switch themes and persist the choice.",
+    "checklist": [
+      "CSS variables for tokens",
+      "Toggle button in header",
+      "Persist preference"
+    ],
+    "estMinutes": 55,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "title": "Solve 3 array problems",
+    "brief": "Pick 3 medium-difficulty array problems and solve them.",
+    "checklist": [
+      "Write brute force first",
+      "Optimize time complexity",
+      "Add complexity notes in comments"
+    ],
+    "estMinutes": 62,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "title": "Design a rate limiter",
+    "brief": "Implement a basic token-bucket rate limiter middleware.",
+    "checklist": [
+      "Track requests per IP",
+      "Return 429 when exceeded",
+      "Add a short test script"
+    ],
+    "estMinutes": 69,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "title": "Set up your project skeleton",
+    "brief": "Initialize a Git repo, scaffold a React + Node app, and push your first commit.",
+    "checklist": [
+      "Create repo",
+      "Add README with your 60-day goal",
+      "Push initial commit"
+    ],
+    "estMinutes": 76,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "title": "Build a responsive navbar",
+    "brief": "Create a navbar that collapses into a mobile menu below 640px.",
+    "checklist": [
+      "Use flexbox/grid",
+      "Add a hamburger toggle",
+      "Test at 390px width"
+    ],
+    "estMinutes": 83,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "title": "Wire up React Router",
+    "brief": "Add client-side routing with at least 3 pages.",
+    "checklist": [
+      "Install react-router-dom",
+      "Create Home/About/Contact routes",
+      "Add active link styles"
+    ],
+    "estMinutes": 90,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "title": "Build a REST API with Express",
+    "brief": "Stand up a basic Express server with 2 endpoints.",
+    "checklist": [
+      "GET /health",
+      "GET /items",
+      "Return JSON, not strings"
+    ],
+    "estMinutes": 97,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "title": "Connect MongoDB",
+    "brief": "Persist data from your API into a MongoDB collection.",
+    "checklist": [
+      "Create a Mongoose schema",
+      "Write a POST endpoint that saves a doc",
+      "Verify in MongoDB Compass or Atlas"
+    ],
+    "estMinutes": 104,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "title": "Add form validation",
+    "brief": "Validate a signup form on both client and server.",
+    "checklist": [
+      "Required-field checks",
+      "Email format check",
+      "Show inline error states"
+    ],
+    "estMinutes": 51,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "title": "Implement authentication basics",
+    "brief": "Add a login flow using JWT or sessions.",
+    "checklist": [
+      "Hash passwords with bcrypt",
+      "Issue a signed JWT",
+      "Protect one route with middleware"
+    ],
+    "estMinutes": 58,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "title": "Design a component library",
+    "brief": "Build 5 reusable UI components: button, card, input, badge, modal.",
+    "checklist": [
+      "One file per component",
+      "Support variants via props",
+      "Add a demo page"
+    ],
+    "estMinutes": 65,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "title": "Animate a page transition",
+    "brief": "Add a subtle enter/exit animation between two views.",
+    "checklist": [
+      "Use CSS transitions or Framer Motion",
+      "Keep it under 300ms",
+      "Respect prefers-reduced-motion"
+    ],
+    "estMinutes": 72,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "title": "Build a dark mode toggle",
+    "brief": "Let users switch themes and persist the choice.",
+    "checklist": [
+      "CSS variables for tokens",
+      "Toggle button in header",
+      "Persist preference"
+    ],
+    "estMinutes": 79,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "title": "Solve 3 array problems",
+    "brief": "Pick 3 medium-difficulty array problems and solve them.",
+    "checklist": [
+      "Write brute force first",
+      "Optimize time complexity",
+      "Add complexity notes in comments"
+    ],
+    "estMinutes": 86,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "title": "Design a rate limiter",
+    "brief": "Implement a basic token-bucket rate limiter middleware.",
+    "checklist": [
+      "Track requests per IP",
+      "Return 429 when exceeded",
+      "Add a short test script"
+    ],
+    "estMinutes": 93,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "title": "Set up your project skeleton",
+    "brief": "Initialize a Git repo, scaffold a React + Node app, and push your first commit.",
+    "checklist": [
+      "Create repo",
+      "Add README with your 60-day goal",
+      "Push initial commit"
+    ],
+    "estMinutes": 100,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "title": "Build a responsive navbar",
+    "brief": "Create a navbar that collapses into a mobile menu below 640px.",
+    "checklist": [
+      "Use flexbox/grid",
+      "Add a hamburger toggle",
+      "Test at 390px width"
+    ],
+    "estMinutes": 47,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "title": "Wire up React Router",
+    "brief": "Add client-side routing with at least 3 pages.",
+    "checklist": [
+      "Install react-router-dom",
+      "Create Home/About/Contact routes",
+      "Add active link styles"
+    ],
+    "estMinutes": 54,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "title": "Build a REST API with Express",
+    "brief": "Stand up a basic Express server with 2 endpoints.",
+    "checklist": [
+      "GET /health",
+      "GET /items",
+      "Return JSON, not strings"
+    ],
+    "estMinutes": 61,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "title": "Connect MongoDB",
+    "brief": "Persist data from your API into a MongoDB collection.",
+    "checklist": [
+      "Create a Mongoose schema",
+      "Write a POST endpoint that saves a doc",
+      "Verify in MongoDB Compass or Atlas"
+    ],
+    "estMinutes": 68,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "title": "Add form validation",
+    "brief": "Validate a signup form on both client and server.",
+    "checklist": [
+      "Required-field checks",
+      "Email format check",
+      "Show inline error states"
+    ],
+    "estMinutes": 75,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "title": "Implement authentication basics",
+    "brief": "Add a login flow using JWT or sessions.",
+    "checklist": [
+      "Hash passwords with bcrypt",
+      "Issue a signed JWT",
+      "Protect one route with middleware"
+    ],
+    "estMinutes": 82,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "title": "Design a component library",
+    "brief": "Build 5 reusable UI components: button, card, input, badge, modal.",
+    "checklist": [
+      "One file per component",
+      "Support variants via props",
+      "Add a demo page"
+    ],
+    "estMinutes": 89,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "title": "Animate a page transition",
+    "brief": "Add a subtle enter/exit animation between two views.",
+    "checklist": [
+      "Use CSS transitions or Framer Motion",
+      "Keep it under 300ms",
+      "Respect prefers-reduced-motion"
+    ],
+    "estMinutes": 96,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "title": "Build a dark mode toggle",
+    "brief": "Let users switch themes and persist the choice.",
+    "checklist": [
+      "CSS variables for tokens",
+      "Toggle button in header",
+      "Persist preference"
+    ],
+    "estMinutes": 103,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "title": "Solve 3 array problems",
+    "brief": "Pick 3 medium-difficulty array problems and solve them.",
+    "checklist": [
+      "Write brute force first",
+      "Optimize time complexity",
+      "Add complexity notes in comments"
+    ],
+    "estMinutes": 50,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "title": "Design a rate limiter",
+    "brief": "Implement a basic token-bucket rate limiter middleware.",
+    "checklist": [
+      "Track requests per IP",
+      "Return 429 when exceeded",
+      "Add a short test script"
+    ],
+    "estMinutes": 57,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "title": "Set up your project skeleton",
+    "brief": "Initialize a Git repo, scaffold a React + Node app, and push your first commit.",
+    "checklist": [
+      "Create repo",
+      "Add README with your 60-day goal",
+      "Push initial commit"
+    ],
+    "estMinutes": 64,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 38,
+    "title": "Build a responsive navbar",
+    "brief": "Create a navbar that collapses into a mobile menu below 640px.",
+    "checklist": [
+      "Use flexbox/grid",
+      "Add a hamburger toggle",
+      "Test at 390px width"
+    ],
+    "estMinutes": 71,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "title": "Wire up React Router",
+    "brief": "Add client-side routing with at least 3 pages.",
+    "checklist": [
+      "Install react-router-dom",
+      "Create Home/About/Contact routes",
+      "Add active link styles"
+    ],
+    "estMinutes": 78,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "title": "Build a REST API with Express",
+    "brief": "Stand up a basic Express server with 2 endpoints.",
+    "checklist": [
+      "GET /health",
+      "GET /items",
+      "Return JSON, not strings"
+    ],
+    "estMinutes": 85,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "title": "Connect MongoDB",
+    "brief": "Persist data from your API into a MongoDB collection.",
+    "checklist": [
+      "Create a Mongoose schema",
+      "Write a POST endpoint that saves a doc",
+      "Verify in MongoDB Compass or Atlas"
+    ],
+    "estMinutes": 92,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "title": "Add form validation",
+    "brief": "Validate a signup form on both client and server.",
+    "checklist": [
+      "Required-field checks",
+      "Email format check",
+      "Show inline error states"
+    ],
+    "estMinutes": 99,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "title": "Implement authentication basics",
+    "brief": "Add a login flow using JWT or sessions.",
+    "checklist": [
+      "Hash passwords with bcrypt",
+      "Issue a signed JWT",
+      "Protect one route with middleware"
+    ],
+    "estMinutes": 46,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 44,
+    "title": "Design a component library",
+    "brief": "Build 5 reusable UI components: button, card, input, badge, modal.",
+    "checklist": [
+      "One file per component",
+      "Support variants via props",
+      "Add a demo page"
+    ],
+    "estMinutes": 53,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 45,
+    "title": "Animate a page transition",
+    "brief": "Add a subtle enter/exit animation between two views.",
+    "checklist": [
+      "Use CSS transitions or Framer Motion",
+      "Keep it under 300ms",
+      "Respect prefers-reduced-motion"
+    ],
+    "estMinutes": 60,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 46,
+    "title": "Build a dark mode toggle",
+    "brief": "Let users switch themes and persist the choice.",
+    "checklist": [
+      "CSS variables for tokens",
+      "Toggle button in header",
+      "Persist preference"
+    ],
+    "estMinutes": 67,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 47,
+    "title": "Solve 3 array problems",
+    "brief": "Pick 3 medium-difficulty array problems and solve them.",
+    "checklist": [
+      "Write brute force first",
+      "Optimize time complexity",
+      "Add complexity notes in comments"
+    ],
+    "estMinutes": 74,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 48,
+    "title": "Design a rate limiter",
+    "brief": "Implement a basic token-bucket rate limiter middleware.",
+    "checklist": [
+      "Track requests per IP",
+      "Return 429 when exceeded",
+      "Add a short test script"
+    ],
+    "estMinutes": 81,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "title": "Set up your project skeleton",
+    "brief": "Initialize a Git repo, scaffold a React + Node app, and push your first commit.",
+    "checklist": [
+      "Create repo",
+      "Add README with your 60-day goal",
+      "Push initial commit"
+    ],
+    "estMinutes": 88,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 50,
+    "title": "Build a responsive navbar",
+    "brief": "Create a navbar that collapses into a mobile menu below 640px.",
+    "checklist": [
+      "Use flexbox/grid",
+      "Add a hamburger toggle",
+      "Test at 390px width"
+    ],
+    "estMinutes": 95,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "title": "Wire up React Router",
+    "brief": "Add client-side routing with at least 3 pages.",
+    "checklist": [
+      "Install react-router-dom",
+      "Create Home/About/Contact routes",
+      "Add active link styles"
+    ],
+    "estMinutes": 102,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 52,
+    "title": "Build a REST API with Express",
+    "brief": "Stand up a basic Express server with 2 endpoints.",
+    "checklist": [
+      "GET /health",
+      "GET /items",
+      "Return JSON, not strings"
+    ],
+    "estMinutes": 49,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "title": "Connect MongoDB",
+    "brief": "Persist data from your API into a MongoDB collection.",
+    "checklist": [
+      "Create a Mongoose schema",
+      "Write a POST endpoint that saves a doc",
+      "Verify in MongoDB Compass or Atlas"
+    ],
+    "estMinutes": 56,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "title": "Add form validation",
+    "brief": "Validate a signup form on both client and server.",
+    "checklist": [
+      "Required-field checks",
+      "Email format check",
+      "Show inline error states"
+    ],
+    "estMinutes": 63,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 55,
+    "title": "Implement authentication basics",
+    "brief": "Add a login flow using JWT or sessions.",
+    "checklist": [
+      "Hash passwords with bcrypt",
+      "Issue a signed JWT",
+      "Protect one route with middleware"
+    ],
+    "estMinutes": 70,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "title": "Design a component library",
+    "brief": "Build 5 reusable UI components: button, card, input, badge, modal.",
+    "checklist": [
+      "One file per component",
+      "Support variants via props",
+      "Add a demo page"
+    ],
+    "estMinutes": 77,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 57,
+    "title": "Animate a page transition",
+    "brief": "Add a subtle enter/exit animation between two views.",
+    "checklist": [
+      "Use CSS transitions or Framer Motion",
+      "Keep it under 300ms",
+      "Respect prefers-reduced-motion"
+    ],
+    "estMinutes": 84,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "title": "Build a dark mode toggle",
+    "brief": "Let users switch themes and persist the choice.",
+    "checklist": [
+      "CSS variables for tokens",
+      "Toggle button in header",
+      "Persist preference"
+    ],
+    "estMinutes": 91,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 59,
+    "title": "Solve 3 array problems",
+    "brief": "Pick 3 medium-difficulty array problems and solve them.",
+    "checklist": [
+      "Write brute force first",
+      "Optimize time complexity",
+      "Add complexity notes in comments"
+    ],
+    "estMinutes": 98,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  },
+  {
+    "day": 60,
+    "title": "Design a rate limiter",
+    "brief": "Implement a basic token-bucket rate limiter middleware.",
+    "checklist": [
+      "Track requests per IP",
+      "Return 429 when exceeded",
+      "Add a short test script"
+    ],
+    "estMinutes": 45,
+    "resources": [
+      {
+        "label": "Track discussion thread",
+        "url": "https://github.com"
+      },
+      {
+        "label": "Similar solved example",
+        "url": "https://github.com"
+      }
+    ]
+  }
+]

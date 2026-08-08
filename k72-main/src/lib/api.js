@@ -172,6 +172,17 @@ export const api = {
        * the backend is unavailable.
        */
 
+      // If there's no auth token, do not expose the demo
+      // student — require login to view a user's streak.
+      if (!getToken()) {
+        return {
+          ok: false,
+          student: null,
+          standing: null,
+          offline: true,
+        };
+      }
+
       return {
         ok: true,
 
